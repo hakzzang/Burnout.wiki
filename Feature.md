@@ -11,6 +11,7 @@
 
     ✔️ `MainActiviy`    
     ✔️ `MainViewModel`
+
   #### 2) Mission
   - 채팅 UI로 제공되는 미션을 수행하는 화면입니다.
   - 미션은 일반 타입, 카메라 타입, 지도 타입으로 제공됩니다.
@@ -19,4 +20,10 @@
 
     ✔️ `MissionActivity`    
     ✔️ `MissionViewModel`
+
   #### 3) Share
+  - 미션 성공, 실패 결과를 보여주는 화면입니다.
+  - 인스타그램으로 공유를 하고, 다음 미션으로 이동할 수 있습니다.
+
+    ✔️ `ShareActivity`    
+    ✔️ `ShareViewModel`
