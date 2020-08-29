@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/22374750/90978874-f01f0100-e58b-11ea-9b35-ec1d4529ee57.png" width="128" height="128">
+
 안녕하세요👏 <br>
 **번아웃 챌린지** 팀입니다.
 
